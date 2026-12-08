@@ -1,0 +1,19 @@
+# Playproof for Godot 4
+
+> Tested spells and combat components for Godot 4.6 (GDScript, 3D), plus free hidden tests and specs for checking
+> code written by AI coding agents. Every rule has a headless test that passes and a sabotage mode that must fail.
+
+## Free (MIT, this repository)
+- [README](README.md): problem → rule → fix table (projectile through walls, explosion through cover, friendly fire, blink into walls, heal revives, poison stacking, homing through walls, cooldown during pause)
+- [AGENTS.md](AGENTS.md): instructions for coding agents
+- [Hidden Test Kit](hidden-test-kit/README.md): specs and hidden tests for a fireball and a fire dome; judge.sh / judge.bat
+- [Spell Core spec](specs/SPELL_CORE_SPEC.md): SpellCaster, Spell, SpellData and 10 spell rules
+- [Combat Core spec](specs/COMBAT_CORE_SPEC.md): HealthComponent, HurtboxComponent, HitboxComponent
+
+## Paid packs (one-time, commercial use allowed, no reselling)
+- [Playproof Spell Core v1.1.0, US$ 12.90](https://pay.hotmart.com/R108842811D?offDiscount=PLAYPROOF10&src=llms): 10 tested spells (Fireball, Frost Nova, Chain Lightning, Meteor, Ice Lance, Arcane Missile, Blink, Healing Circle, Venom Bolt, Gravity Well), mana, cooldowns, spell bar, effects, icons, sounds; includes Combat Core; prove.sh → ALL PROVEN
+- [Playproof Combat Core v1.0.0, US$ 7.20](https://pay.hotmart.com/C108793070H?offDiscount=PLAYPROOF10&src=llms): hitbox, hurtbox, health, knockback, damage zones, health bars
+
+## Optional
+- [itch.io page of the free kit](https://playproof.itch.io/hidden-test-kit)
+- [YouTube @Playproof0](https://www.youtube.com/@Playproof0): AI coding agents tested on the same Godot task
